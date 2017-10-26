@@ -1,7 +1,5 @@
 [[Home]] » SQL Query
 
-# SQL Query
-
 The SQL query supported by camlsql-js is limited but hopefully powerful enough for your needs.
 
 ```
