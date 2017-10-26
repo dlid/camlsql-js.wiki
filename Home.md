@@ -6,6 +6,8 @@ Welcome to the camlsql-js wiki!
 - [[SQL Query]] - Write your SQL statement
 - [[Parameters]] - Bind your parameters
 - [[Executing|exec]] - Executing the query
+- [[Examples]] - to get you started
+
 
 ## Static Methods
 
