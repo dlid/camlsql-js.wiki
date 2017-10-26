@@ -1,7 +1,5 @@
 [[Home]] » Prepare Query
 
-# Prepare Query
-
 To create a new camlsql-js query you have two options. You can create it as usual like this:
 
 ```var query = new camlsql(SQL_QUERY, PARAMETERS);```
