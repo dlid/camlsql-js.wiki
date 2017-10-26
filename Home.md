@@ -7,7 +7,8 @@ Welcome to the camlsql-js wiki!
 - [[Parameters]] - Bind your parameters
 - [[Executing|exec]] - Executing the query
 
-## Methods
+## Static Methods
+
 - camlsql.text()
 - camlsql.number()
 - camlsql.guid()
@@ -15,5 +16,5 @@ Welcome to the camlsql-js wiki!
 
 ## Learn more
 
-- [[QuerySchema]]
+- [[QuerySchema]] - How the camlsql corresponds to the QuerySchema
 
