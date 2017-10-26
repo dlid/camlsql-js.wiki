@@ -14,6 +14,7 @@ SELECT
 ```
 
 ***TBD*** GROUP BY
+***TBD*** Joins
 
 - `field_name` is the Field Name in the list. This will be used in the FieldRef `Name` parameter and generate the `<ViewFields>` Element
 - `list_name` is the name of the SharePoint List itself.
