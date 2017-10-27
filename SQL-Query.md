@@ -20,12 +20,12 @@ SELECT
 
 ### Field Name
 
-This is a comma separated list of Field Names (ID not supported yet).
+This is a comma separated list of Field Names (ID not supported yet). Note that these are the internal field names.
 
 ```
 SELECT * FROM List
-SELECT Title, Field 2 FROM List
-SELECT Title, [Field 2] FROM List
+SELECT Title, Field2 FROM List
+SELECT Title, [Field2] FROM List
 ```
 - Using * will not create a ViewFields element at all
 - [ and ] around a field name will be trimmed away
