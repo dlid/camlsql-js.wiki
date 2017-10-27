@@ -12,10 +12,18 @@ Welcome to the camlsql-js wiki!
 
 ## Static Methods
 
-- camlsql.text()
-- camlsql.number()
-- camlsql.guid()
-- camlsql....
+- [[camlsql.choice method]] - *TBD*
+- [[camlsql.datetime method]] - *TBD* Create a DateTime parameter
+- [[camlsql.guid method]] - *TBD*
+- [[camlsql.in method]] - *TBD*
+- [[camlsql.lookup  method]] - *TBD* Create a Lookup parameter
+- [[camlsql.month method]] - *TBD*
+- [[camlsql.multichoice method]] - *TBD*
+- [[camlsql.number method]]- Create a Number parameter
+- [[camlsql.text method]] - Create a Text parameter
+- [[camlsql.today method]] - Create a [[Today Element]] parameter
+- [[camlsql.url method]] - *TBD*
+
 
 ## Learn more
 
