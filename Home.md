@@ -23,6 +23,7 @@ Welcome to the camlsql-js wiki!
 - [[camlsql.text method]] - Create a Text parameter
 - [[camlsql.today method]] - Create a [[Today Element]] parameter
 - [[camlsql.url method]] - *TBD*
+- [[camlsql.user method]] - *TBD*
 
 
 ## Learn more
