@@ -27,4 +27,5 @@ Query Schema (July 15, 2011). _Microsoft Developer Network_ - https://msdn.micro
 - [[Now Element]] - _TBD_
 - [[Or Element]] - `WHERE Field1 = ? OR Field2 = ?`, `['some', 15]`
 - [[OrderBy Element]] - 
+- [[Today Element]] - _TBD_
 - [[Membership Element]] - _TBD_
