@@ -8,7 +8,7 @@ SELECT
     field_name [, field_name ...]
     FROM list_name
     [WHERE where_condition]
-    [ORDER BY field_name [ASC | DESC], ...]
+    [ORDER BY [data_type:]field_name [ASC | DESC], ...]
     [LIMIT row_count]
 ```
 
@@ -69,6 +69,23 @@ camlsql.prepare("SELECT Title FROM [List] ORDER BY [Title], [Created] DESC");
 ```
 
 The conditions you set here will create the `<OrderBy>` element.
+
+#### Order By - DataType
+
+To set the `Type` attribute on the OrderBy FieldRef element, add it before the field name followed by a colon.
+
+```
+ORDER BY DateTime:Created
+```
+
+Would give the XML:
+
+```
+<OrderBy>
+ <FieldRef Name="Created" Type="DateTime" />
+</OrderBy>
+```
+
 
 ### Limit
 
