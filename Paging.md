@@ -1,4 +1,4 @@
-Home » Paging
+[[Home]] » Paging
 
 Paging with CAML queries is an interesting creature. It's a bit strange.
 
@@ -17,23 +17,31 @@ Page 1: Get first 10 rows (save: X = ID of the last item)
 Page 2: Get first 10 rows (from id: X)
 ```
 
+In the exec callback you will get pagingInfo as the third parameter. This will contain a nextPage and prevPage property.
+
+The value of these properties can be pass into the pagingInfo property of exec.
+
 ```
 
-camlsql.prepare("SELECT * FROM [TheList] LIMIT 50")
-   .exec(function(err, rows, paging) {
-     // Here you can save the paging.nextPage info and use it in the next page's query:
-    nextPage = paging.nextPage
-   });
+var sql = "SELECT * FROM [TheList] ORDER BY Title LIMIT 50",
+    nextPage, prevPage;
 
-// Pass the saved value as pagingInfo parameter when invoking exec:
+function handleResult(err, rows, paging) {
+ // Here you can save the paging.nextPage info and use it in the next page's query:
+ nextPage = paging.nextPage
+ prevPage = paging.prevPage;
+}
 
-camlsql.prepare("SELECT * FROM [TheList] LIMIT 50")
+// First query
+camlsql.prepare(sql).exec(handleResult);
+
+// When going to next page, pass the saved value as pagingInfo parameter when invoking exec.
+// The nextPage will be null if there is no next page
+
+camlsql.prepare(sql)
    .exec({
      pagingInfo : nextPage
-   }, function(err, rows, pagingInfo) {
-     // Here you can save the pagingInfo.nextPage info and use it in the next page's query:
-    nextPage = pagingInfo.nextPage
-   });
+   }, handleResult);
 
 ```
 
