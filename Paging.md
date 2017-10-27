@@ -37,4 +37,4 @@ camlsql.prepare("SELECT * FROM [TheList] LIMIT 50")
 
 ```
 
-
+Thanks to https://social.technet.microsoft.com/wiki/contents/articles/18606.sharepoint-2013-paging-with-sharepoint-client-object-model.aspx for clearing this up for me!
