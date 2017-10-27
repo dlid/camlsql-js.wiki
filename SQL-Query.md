@@ -8,7 +8,7 @@ SELECT
     FROM list_name
     [WHERE where_condition]
     [ORDER BY field_name [ASC | DESC], ...]
-    [LIMIT {[offset,] row_count]
+    [LIMIT row_count]
 ```
 
 ***TBD*** GROUP BY
@@ -58,4 +58,24 @@ camlsql.prepare("SELECT * FROM [List] WHERE [Title] = @title", {
 });
 ```
 Read more about [[Parameters]].
+
+### Order by 
+
+```
+camlsql.prepare("SELECT Title FROM [List] ORDER BY [Title] ");
+camlsql.prepare("SELECT Title FROM [List] ORDER BY [Title] DESC");
+camlsql.prepare("SELECT Title FROM [List] ORDER BY [Title], [Created] DESC");
+```
+
+The conditions you set here will create the `<OrderBy>` element.
+
+### Limit
+
+```
+camlsql.prepare("SELECT Title FROM [List] LIMIT 50");
+```
+
+This will set the `<RowLimit>` element.
+
+Read up on [[Paging]] to know more of how you can handle pagination.
 
