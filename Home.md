@@ -12,7 +12,6 @@ Welcome to the camlsql-js wiki!
 
 ## Static Methods
 
-- [[camlsql.choice method]] - *TBD*
 - [[camlsql.datetime method]] - *TBD* Create a DateTime parameter
 - [[camlsql.guid method]] - *TBD*
 - [[camlsql.in method]] - *TBD*
