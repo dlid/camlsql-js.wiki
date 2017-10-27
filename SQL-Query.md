@@ -4,6 +4,7 @@ The SQL query supported by camlsql-js is limited but hopefully powerful enough f
 
 ```
 SELECT
+    [SCOPE {DEFAULTVALUE | RECURSIVE | RECURSIVEALL | FILESONLY}]
     field_name [, field_name ...]
     FROM list_name
     [WHERE where_condition]
@@ -13,6 +14,7 @@ SELECT
 
 ***TBD*** Joins?
 
+- The SCOPE operator will set the [[ViewScope|https://msdn.microsoft.com/en-us/library/microsoft.sharepoint.client.viewscope.aspx]].
 - `field_name` is the Field Name in the list. This will be used in the FieldRef `Name` parameter and generate the `<ViewFields>` Element
 - `list_name` is the name of the SharePoint List itself.
 - `where_condition` indicates the condition or conditions that must evaluate to true for the row to be selected. This will generate the `<Query>`
