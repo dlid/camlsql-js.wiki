@@ -10,6 +10,12 @@ Welcome to the camlsql-js wiki!
 - [[Examples]] - to get you started
 
 
+-------------------
+
+- [[Joins]]
+- [[GroupBy]]
+
+
 ## Static Methods
 
 - [[camlsql.datetime method]] - *TBD* Create a DateTime parameter
