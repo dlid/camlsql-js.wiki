@@ -1,4 +1,6 @@
-This is just a little reminder page to list SQL query possibilities and what should work.
+This page is my SQL query reference sheet. All these queries are tested with every build so that the outcoming xml shall remain correct.
+
+I imagine this list to grow quite a bit over time, and I think it's important that it exists.
 
 ## SQL Query #001
 
@@ -169,28 +171,28 @@ This is just a little reminder page to list SQL query possibilities and what sho
 <View>
     <Query>
         <Where>
-            <And>
-                <Contains>
-                    <FieldRef Name="BodyText" />
-                    <Value Type="Text">hi</Value>
-                </Contains>
-                <Or>
+            <Or>
+                <And>
+                    <Contains>
+                        <FieldRef Name="BodyText" />
+                        <Value Type="Text">hi</Value>
+                    </Contains>
                     <Contains>
                         <FieldRef Name="BodyText" />
                         <Value Type="Text">world</Value>
                     </Contains>
-                    <And>
-                        <Contains>
-                            <FieldRef Name="BodyText" />
-                            <Value Type="Text">hi</Value>
-                        </Contains>
-                        <Contains>
-                            <FieldRef Name="BodyText" />
-                            <Value Type="Text">world</Value>
-                        </Contains>
-                    </And>
-                </Or>
-            </And>
+                </And>
+                <And>
+                    <Contains>
+                        <FieldRef Name="BodyText" />
+                        <Value Type="Text">hi</Value>
+                    </Contains>
+                    <Contains>
+                        <FieldRef Name="BodyText" />
+                        <Value Type="Text">world</Value>
+                    </Contains>
+                </And>
+            </Or>
         </Where>
     </Query>
 </View>
