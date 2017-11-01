@@ -157,3 +157,41 @@ This is just a little reminder page to list SQL query possibilities and what sho
     </Query>
 </View>
 ```
+
+## SQL Query #006
+
+> **As a** user **I want** to search for "hi world" and expect to find all pages where the body contains both terms **so that** I can narrow down my search by adding terms
+
+1. "`SELECT * FROM List WHERE (BodyText LIKE @term1 AND BodyText LIKE @term2) OR (BodyText LIKE @term1 AND BodyText LIKE @term2)`", `{"@term1" : "hi", "@term2" : "world"}`
+2. "`SELECT * FROM List WHERE ((BodyText LIKE @term1 AND BodyText LIKE @term2) OR (BodyText LIKE @term1 AND BodyText LIKE @term2))`", `{"@term1" : "hi", "@term2" : "world"}`
+
+```
+<View>
+    <Query>
+        <Where>
+            <And>
+                <Contains>
+                    <FieldRef Name="BodyText" />
+                    <Value Type="Text">hi</Value>
+                </Contains>
+                <Or>
+                    <Contains>
+                        <FieldRef Name="BodyText" />
+                        <Value Type="Text">world</Value>
+                    </Contains>
+                    <And>
+                        <Contains>
+                            <FieldRef Name="BodyText" />
+                            <Value Type="Text">hi</Value>
+                        </Contains>
+                        <Contains>
+                            <FieldRef Name="BodyText" />
+                            <Value Type="Text">world</Value>
+                        </Contains>
+                    </And>
+                </Or>
+            </And>
+        </Where>
+    </Query>
+</View>
+```
