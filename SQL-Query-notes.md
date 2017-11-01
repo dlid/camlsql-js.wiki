@@ -116,3 +116,44 @@ This is just a little reminder page to list SQL query possibilities and what sho
     </Query>
 </View>
 ```
+## SQL Query #005
+
+1. "`SELECT * FROM List WHERE (Field1 = ? AND Field2 = ?) AND Field3 = ? AND (Field4 = ? OR Field5 = ?)`", `[1, 2, 3, 4, 5]`
+2. "`SELECT * FROM List WHERE (Field1 = ? AND Field2 = ?) AND (Field3 = ?) AND (Field4 = ? OR Field5 = ?)`", `[1, 2, 3, 4, 5]`
+
+```
+<View>
+    <Query>
+        <Where>
+            <And>
+                <And>
+                    <Eq>
+                        <FieldRef Name="Field1" />
+                        <Value Type="Number">1</Value>
+                    </Eq>
+                    <Eq>
+                        <FieldRef Name="Field2" />
+                        <Value Type="Number">2</Value>
+                    </Eq>
+                </And>
+                <And>
+                    <Eq>
+                        <FieldRef Name="Field3" />
+                        <Value Type="Number">3</Value>
+                    </Eq>
+                    <Or>
+                        <Eq>
+                            <FieldRef Name="Field4" />
+                            <Value Type="Number">4</Value>
+                        </Eq>
+                        <Eq>
+                            <FieldRef Name="Field5" />
+                            <Value Type="Number">5</Value>
+                        </Eq>
+                    </Or>
+                </And>
+            </And>
+        </Where>
+    </Query>
+</View>
+```
