@@ -8,7 +8,7 @@ Welcome to the camlsql-js wiki!
 - [[Executing|exec]] - Executing the query
   - [[Paging]] - How to use RowLimit and pages
 - [[Examples]] - to get you started
-
+- [[SQL Test Queries]] 
 
 -------------------
 
