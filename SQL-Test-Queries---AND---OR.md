@@ -2,7 +2,9 @@ This page is my SQL query reference sheet. All these queries are tested with eve
 
 I imagine this list to grow quite a bit over time, and I think it's important that it exists.
 
-## SQL Query #001
+These tests can be found in `camlsql.sql_and-or_testqueries.spec.js` and here I will attempt to cover different AND/OR statements with and without groups.
+
+## SQL AND/OR Test Query #001
 
 1. `SELECT * FROM List WHERE Field1 = ? AND Field2 = ?`, `['Value 1', 'Value 2']`
 2. `SELECT * FROM List WHERE ( Field1 = ? AND Field2 = ? )`, `['Value 1', 'Value 2']`
@@ -27,7 +29,7 @@ I imagine this list to grow quite a bit over time, and I think it's important th
 </View>
 ```
 
-## SQL Query #002
+## SQL AND/OR Test Query #002
 
 1. `SELECT * FROM List WHERE (Field1 = ? AND Field2 = ?) OR Field2 = ?`, `['Value 1', 'Value 2', 'Value 3']`
 2. `SELECT * FROM List WHERE (Field1 = ? AND Field2 = ?) OR (Field2 = ?)`, `['Value 1', 'Value 2', 'Value 3']`
@@ -59,7 +61,7 @@ I imagine this list to grow quite a bit over time, and I think it's important th
 </View>
 ```
 
-## SQL Query #003
+## SQL AND/OR Test Query #003
 
 1. "`SELECT * FROM List WHERE Field1 = ? AND Field2 = ? OR (Field2 = ?)`", `['Value 1', 'Value 2', 'Value 3']`
 2. "`SELECT * FROM List WHERE (Field1 = ? AND Field2 = ?) OR (Field2 = ?)`", `['Value 1', 'Value 2', 'Value 3']`
@@ -89,7 +91,7 @@ I imagine this list to grow quite a bit over time, and I think it's important th
 </View>
 ```
 
-## SQL Query #004
+## SQL AND/OR Test Query #004
 
 1. "`SELECT * FROM List WHERE Field1 = ? AND Field2 = ? OR Field2 = ?`", `['Value 1', 'Value 2', 'Value 3']`
 2. "`SELECT * FROM List WHERE Field1 = ? AND (Field2 = ? OR Field2 = ?)`", `['Value 1', 'Value 2', 'Value 3']`
@@ -118,7 +120,7 @@ I imagine this list to grow quite a bit over time, and I think it's important th
     </Query>
 </View>
 ```
-## SQL Query #005
+## SQL AND/OR Test Query #005
 
 1. "`SELECT * FROM List WHERE (Field1 = ? AND Field2 = ?) AND Field3 = ? AND (Field4 = ? OR Field5 = ?)`", `[1, 2, 3, 4, 5]`
 2. "`SELECT * FROM List WHERE (Field1 = ? AND Field2 = ?) AND (Field3 = ?) AND (Field4 = ? OR Field5 = ?)`", `[1, 2, 3, 4, 5]`
@@ -160,7 +162,7 @@ I imagine this list to grow quite a bit over time, and I think it's important th
 </View>
 ```
 
-## SQL Query #006
+## SQL AND/OR Test Query #006
 
 > **As a** user **I want** to search for "hi world" and expect to find all pages where the body contains both terms **so that** I can narrow down my search by adding terms
 
