@@ -7,7 +7,7 @@ SELECT
     [SCOPE {DEFAULTVALUE | RECURSIVE | RECURSIVEALL | FILESONLY}]
     field_name [, field_name ...]
     FROM list_name
-    [ [LEFT] JOIN list_name AS list_alias ON list_name.field_name = list_name.field_name [...]]
+    [ [LEFT] JOIN list_alias ON list_name.field_name [...]]
     [WHERE where_condition]
     [ORDER BY [data_type:]field_name [ASC | DESC], ...]
     [LIMIT row_count]
