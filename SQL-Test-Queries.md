@@ -23,7 +23,7 @@ Here follows a list of pages containing SQL queries and their generated XML. All
 - [[SQL Test Queries - Numeric parameters]]
 - [[SQL Test Queries - DateTime parameters]]
 - [[SQL Test Queries - Text parameters]]
-
+- [[SQL Test Queries - User parameters]]
 
 
 
