@@ -5,7 +5,7 @@ In the project I run tests on a lot of different queries so that I can keep trac
 Here follows a list of pages containing SQL queries and their generated XML. All the queries in these pages are tested with each build and a failed test will cause build failure.
 
 - [[SQL Test Queries - AND / OR]]
-- [[SQL Test Queries ORDER BY]]
+- [[SQL Test Queries - ORDER BY]]
 - [[SQL Test Queries - NULL]]
 - [[SQL Test Queries - LIMIT]]
 - [[SQL Test Queries - JOIN]]
