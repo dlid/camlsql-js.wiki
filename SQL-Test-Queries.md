@@ -6,6 +6,7 @@ Here follows a list of pages containing SQL queries and their generated XML. All
 
 - [[SQL Test Queries - AND / OR]]
 - [[SQL Test Queries - ORDER BY]]
+- [[SQL Test Queries - GROUP BY]]
 - [[SQL Test Queries - NULL]]
 - [[SQL Test Queries - LIMIT]]
 - [[SQL Test Queries - JOIN]]
