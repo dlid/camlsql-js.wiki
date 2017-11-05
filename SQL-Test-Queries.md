@@ -27,6 +27,7 @@ Here follows a list of pages containing SQL queries and their generated XML. All
 - [[SQL Test Queries - Membership parameters]]
 
 
+- [[SQL Test Queries - Combinations]]
 
 
 
