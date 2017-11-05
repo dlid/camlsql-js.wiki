@@ -1,4 +1,4 @@
-## SQL Test Query - JOIN #001
+## SQL Test Query - Field Selection #001
 
 > Using * to select all fields
 
@@ -7,7 +7,7 @@
 ```
 ```
 
-## SQL Test Query - JOIN #002
+## SQL Test Query - Field Selection #002
 
 > Selecting two fields (with bad syntax - not wrapping field name with spaces in [ ])
 
@@ -17,7 +17,7 @@
 Uncaught [camlsql] Invalid syntax: Field 2
 ```
 
-## SQL Test Query - JOIN #003
+## SQL Test Query - Field Selection #003
 
 > Selecting two fields (wrapping [Field 2] correctly)
 
@@ -32,7 +32,7 @@ Uncaught [camlsql] Invalid syntax: Field 2
 </View>
 ```
 
-## SQL Test Query - JOIN #004
+## SQL Test Query - Field Selection #004
 
 > More complex encoding of field names
 
