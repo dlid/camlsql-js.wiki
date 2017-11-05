@@ -67,4 +67,5 @@ GROUP BY [Field1] limit 100`
         <FieldRef Name="PersonalityType" />
     </ViewFields>
     <RowLimit>100</RowLimit>
-</View>```
+</View>
+```
