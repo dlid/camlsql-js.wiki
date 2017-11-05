@@ -26,3 +26,13 @@ TBD
 </View>
 ```
 
+## SQL GROUP BY Test Query #002
+
+> When executing using exec method (pass true to getXml method)
+
+1. "`SELECT * FROM List1 GROUP BY Title`"
+
+```
+```
+
+- (Empty result)
