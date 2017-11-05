@@ -1,5 +1,3 @@
-These are the tests and expected results for JOINs. These tests can be found in `camlsql.sql_joins.spec.js`.
- 
 ## SQL Test Query - JOIN #001
 
 > Using * to select all fields
