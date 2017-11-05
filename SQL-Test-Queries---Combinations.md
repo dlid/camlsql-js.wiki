@@ -6,7 +6,7 @@
          PersonalityList.type AS PersonalityType 
 FROM     List1 
 JOIN     [PersonalityList] 
-ON       List1.PersonalityType 
+ON       List1.Personality 
 WHERE    x LIKE ? 
 AND      ( 
                   [Field2] > ? 
@@ -53,7 +53,7 @@ GROUP BY [Field1] limit 100`
     <Joins>
         <Join ListAlias="PersonalityList">
             <Eq>
-                <FieldRef Name="PersonalityType" RefType="Id" />
+                <FieldRef Name="Personality" RefType="Id" />
                 <FieldRef List="PersonalityList" Name="Id" />
             </Eq>
         </Join>
