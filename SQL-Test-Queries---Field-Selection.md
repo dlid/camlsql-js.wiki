@@ -33,3 +33,20 @@ Uncaught [camlsql] Invalid syntax: Field 2
     </ViewFields>
 </View>
 ```
+
+## SQL Test Query - JOIN #004
+
+> More complex encoding of field names
+
+1. "`SELECT Field1, [Field 2], [Åldersbenämning] FROM List1`"
+
+```
+<View>
+    <ViewFields>
+        <FieldRef Name="Field1" />
+        <FieldRef Name="Field_x0020_2" />
+        <FieldRef Name="_x00c5_ldersben_x00e4_mning" />
+    </ViewFields>
+</View>
+```
+
