@@ -10,7 +10,7 @@ Here follows a list of pages containing SQL queries and their generated XML. All
 - [[SQL Test Queries - NULL]]
 - [[SQL Test Queries - LIMIT]]
 - [[SQL Test Queries - JOIN]]
-- [[SQL Test Queries - Field Selection]]
+- [[SQL Test Queries - Field Selection|SQL Test Queries     Field Selection]]
 - [[SQL Test Queries - IN statement]]
 - [[SQL Test Queries - LIKE statement]]
 - [[SQL Test Queries - Gt statement]]
