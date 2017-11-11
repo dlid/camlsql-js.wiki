@@ -2,35 +2,19 @@ Welcome to the camlsql-js wiki!
 
 ## Get started
 
-- [[Prepare your query|camlsql.prepare method]] - Create a new camlsql-js object
-- [[SQL Query]] - Write your SQL statement
-- [[Parameter Types]] - Bind your parameters
-- [[Executing|exec]] - Executing the query
-  - [[Paging]] - How to use RowLimit and pages
-- [[Examples]] - to get you started
-- [[SQL Test Queries]] 
+1. [[Prepare your query|camlsql.prepare method]] - Create a new camlsql-js object
+2. Check out the syntax of the [[SQL Query]] - it should feel familiar
+3. Read about [[Parameter Types]] to learn about different field types
+4. Execute the query using [[exec|exec]]
+5. Check all the [[Examples]] and the [[SQL Test Queries]] to learn more
 
 -------------------
 
-- [[Joins]]
-- [[GroupBy]]
+## Camlsql Methods
 
-
-## Static Methods
-
-- [[camlsql.prepare method]] - Prepare your query and bind parameters
-- [[camlsql.datetime method]] - *TBD* Create a DateTime parameter
-- [[camlsql.guid method]] - *TBD*
-- [[camlsql.in method]] - *TBD*
-- [[camlsql.lookup  method]] - *TBD* Create a Lookup parameter
-- [[camlsql.month method]] - *TBD*
-- [[camlsql.multichoice method]] - *TBD*
-- [[camlsql.number method]]- Create a Number parameter
-- [[camlsql.text method]] - Create a Text parameter
-- [[camlsql.today method]] - Create a [[Today Element]] parameter
-- [[camlsql.url method]] - *TBD*
-- [[camlsql.user method]] - *TBD*
-
+- See [[Parameter Types]] for parameter type methods available
+- [[camlsql.prepare method]] - to prepare your query. Returns a [[CamlSqlQuery]] object
+- [[camlsql.encode method]] - to encode a field name
 
 ## Learn more
 
