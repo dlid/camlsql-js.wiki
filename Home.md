@@ -18,6 +18,7 @@ Welcome to the camlsql-js wiki!
 
 ## Static Methods
 
+- [[camlsql.prepare method]] - Prepare your query and bind parameters
 - [[camlsql.datetime method]] - *TBD* Create a DateTime parameter
 - [[camlsql.guid method]] - *TBD*
 - [[camlsql.in method]] - *TBD*
